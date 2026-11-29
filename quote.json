@@ -3,47 +3,47 @@
   "source": "oddspapi",
   "sponsored": true,
   "partnerBest": true,
-  "updatedAt": "2026-11-28T13:44:42.815Z",
+  "updatedAt": "2026-11-29T13:51:19.810Z",
   "event": {
-    "name": "Sassuolo – Napoli",
+    "name": "Monza – Como",
     "competition": "Serie A",
-    "market": "Under/Over 1,5 1° tempo",
-    "selection": "Over 1,5",
+    "market": "Esito 1° tempo",
+    "selection": "2 (Como)",
     "icon": "tempo",
     "teams": [
       {
-        "name": "Sassuolo",
-        "short": "Sassuolo",
-        "abbr": "SAS"
+        "name": "Monza",
+        "short": "Monza",
+        "abbr": "MON"
       },
       {
-        "name": "Napoli",
-        "short": "Napoli",
-        "abbr": "NAP"
+        "name": "Como",
+        "short": "Como",
+        "abbr": "COM"
       }
     ],
-    "kickoff": "2026-11-29T14:00:00.000Z"
+    "kickoff": "2026-12-05T14:00:00.000Z"
   },
   "odds": [
     {
       "operatorId": "quigioco",
       "operator": "Quigioco.it",
-      "odd": 2.31
+      "odd": 1.94
     },
     {
-      "operatorId": "admiralbet",
-      "operator": "AdmiralBet",
-      "odd": 2.25
+      "operatorId": "leovegas",
+      "operator": "LeoVegas",
+      "odd": 1.93
     },
     {
       "operatorId": "betflag",
       "operator": "BetFlag",
-      "odd": 2.25
+      "odd": 1.9
     },
     {
-      "operatorId": "eurobet",
-      "operator": "Eurobet",
-      "odd": 2.2
+      "operatorId": "netbet",
+      "operator": "NetBet",
+      "odd": 1.9
     }
   ]
 }
