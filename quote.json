@@ -3,47 +3,47 @@
   "source": "oddspapi",
   "sponsored": true,
   "partnerBest": true,
-  "updatedAt": "2026-11-29T13:51:19.810Z",
+  "updatedAt": "2026-11-30T16:20:12.450Z",
   "event": {
-    "name": "Monza – Como",
+    "name": "Napoli – Lecce",
     "competition": "Serie A",
-    "market": "Esito 1° tempo",
-    "selection": "2 (Como)",
+    "market": "Under/Over 1,5 1° tempo",
+    "selection": "Over 1,5",
     "icon": "tempo",
     "teams": [
       {
-        "name": "Monza",
-        "short": "Monza",
-        "abbr": "MON"
+        "name": "Napoli",
+        "short": "Napoli",
+        "abbr": "NAP"
       },
       {
-        "name": "Como",
-        "short": "Como",
-        "abbr": "COM"
+        "name": "Lecce",
+        "short": "Lecce",
+        "abbr": "LEC"
       }
     ],
-    "kickoff": "2026-12-05T14:00:00.000Z"
+    "kickoff": "2026-12-05T19:45:00.000Z"
   },
   "odds": [
     {
       "operatorId": "quigioco",
       "operator": "Quigioco.it",
-      "odd": 1.94
+      "odd": 2.33
     },
     {
-      "operatorId": "leovegas",
-      "operator": "LeoVegas",
-      "odd": 1.93
+      "operatorId": "888sport",
+      "operator": "888sport",
+      "odd": 2.3
     },
     {
       "operatorId": "betflag",
       "operator": "BetFlag",
-      "odd": 1.9
+      "odd": 2.3
     },
     {
-      "operatorId": "netbet",
-      "operator": "NetBet",
-      "odd": 1.9
+      "operatorId": "leovegas",
+      "operator": "LeoVegas",
+      "odd": 2.28
     }
   ]
 }
