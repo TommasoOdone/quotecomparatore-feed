@@ -3,7 +3,7 @@
   "source": "oddspapi",
   "sponsored": true,
   "partnerBest": true,
-  "updatedAt": "2026-12-01T23:17:49.910Z",
+  "updatedAt": "2026-12-03T04:26:11.136Z",
   "event": {
     "name": "Genoa – Torino",
     "competition": "Serie A",
@@ -28,7 +28,7 @@
     {
       "operatorId": "quigioco",
       "operator": "Quigioco.it",
-      "odd": 2.95
+      "odd": 2.96
     },
     {
       "operatorId": "betflag",
